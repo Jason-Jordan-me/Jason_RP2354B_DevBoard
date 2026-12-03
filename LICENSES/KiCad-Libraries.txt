@@ -1,0 +1,14 @@
+The included project-local symbols and footprint snapshots are from the KiCad libraries, compiled by the KiCad community.
+
+Original library projects:
+https://gitlab.com/kicad/libraries/kicad-symbols
+https://gitlab.com/kicad/libraries/kicad-footprints
+
+These library files retain the Creative Commons Attribution-ShareAlike 4.0 International licence, with the KiCad library exception. The full CC-BY-SA licence is included as CC-BY-SA-4.0.txt. Library licensing statement: https://www.kicad.org/libraries/license/
+
+KiCad library exception (applicable to electronic designs using the library data):
+To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'.
+
+The project-local library collection contains only the symbols (including their inheritance parents) and assigned footprints used by this schematic. Entries were extracted from the installed KiCad 10 libraries without intentional changes to their electrical or mechanical definitions. The schematic embeds resolved copies of these same symbols.
+
+This notice applies to the KiCad library material and does not assign a licence to Jason's overall board design. No upstream Raspberry Pi, Isaac Lay or Arianna Espinosa schematic file is included in this package.

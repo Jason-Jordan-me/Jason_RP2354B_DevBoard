@@ -1,0 +1,44 @@
+Reference,Value,Footprint,ManufacturerPartNumber,Note,DNP
+U1,RP2354B,Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm,RP2354B,QFN80 + exposed pad; not pin-compatible with A package,False
+J1,USB Micro-B,Connector_USB:USB_Micro-B_Amphenol_10118194-0001LF_Horizontal,10118194-0001LF,,False
+U3,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,USBLC6-2SC6,,False
+R1,27,Resistor_SMD:R_0402_1005Metric,,Place close to RP2354B USB pin,False
+R2,27,Resistor_SMD:R_0402_1005Metric,,Place close to RP2354B USB pin,False
+U2,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,AP2112K-3.3TRG1,,False
+C1,2.2uF,Capacitor_SMD:C_0603_1608Metric,,"X7R, >=10V, regulator input",False
+C2,4.7uF,Capacitor_SMD:C_0603_1608Metric,,"X7R, >=10V, regulator output",False
+L1,3.3uH,Inductor_SMD:L_Abracon_AOTA-B201610S,AOTA-B201610S3R3-101-T,Copy Raspberry Pi regulator PCB placement and inductor dot orientation exactly,False
+C3,4.7uF,Capacitor_SMD:C_0603_1608Metric,,"Core regulator input at U1 pin64; X7R >=10V, ESR<=50mOhm",False
+C4,4.7uF,Capacitor_SMD:C_0603_1608Metric,,"Core regulator output; X7R >=10V, +/-20%, ESR<=250mOhm, ESL<=6nH",False
+R3,33,Resistor_SMD:R_0402_1005Metric,,Filter for VREG_AVDD pin61,False
+C5,4.7uF,Capacitor_SMD:C_0603_1608Metric,,VREG_AVDD filter at pin61; X7R >=10V,False
+C6,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin5; X7R >=10V; place at pin,False
+C7,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin15; X7R >=10V; place at pin,False
+C8,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin24; X7R >=10V; place at pin,False
+C9,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin29; X7R >=10V; place at pin,False
+C10,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin41; X7R >=10V; place at pin,False
+C11,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin50; X7R >=10V; place at pin,False
+C12,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin60; X7R >=10V; place at pin,False
+C13,100nF,Capacitor_SMD:C_0402_1005Metric,,IOVDD pin76; X7R >=10V; place at pin,False
+C14,100nF,Capacitor_SMD:C_0402_1005Metric,,ADC_AVDD pin59; X7R >=10V,False
+C15,100nF,Capacitor_SMD:C_0402_1005Metric,,USB_OTP_VDD pin68; X7R >=10V,False
+C16,100nF,Capacitor_SMD:C_0402_1005Metric,,QSPI_IOVDD pin69; X7R >=10V,False
+C17,100nF,Capacitor_SMD:C_0402_1005Metric,,DVDD10; X7R >=10V,False
+C18,100nF,Capacitor_SMD:C_0402_1005Metric,,DVDD32; X7R >=10V,False
+C19,100nF,Capacitor_SMD:C_0402_1005Metric,,DVDD51; X7R >=10V,False
+C20,4.7uF,Capacitor_SMD:C_0603_1608Metric,,"Extra far-side bulk at DVDD32, additional to regulator COUT; X7R >=10V",False
+Y1,12MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,ABM8-272-T3,,False
+C21,15pF,Capacitor_SMD:C_0603_1608Metric,,C0G/NP0 >=25V; load capacitors selected for ABM8-272-T3,False
+C22,15pF,Capacitor_SMD:C_0603_1608Metric,,C0G/NP0 >=25V; load capacitors selected for ABM8-272-T3,False
+R4,1k,Resistor_SMD:R_0402_1005Metric,,"Crystal damping, XOUT side",False
+R5,10k,Resistor_SMD:R_0402_1005Metric,,RUN pull-up,False
+SW1,RESET,Button_Switch_THT:SW_PUSH_6mm_H4.3mm,,,False
+R6,1k,Resistor_SMD:R_0402_1005Metric,,Required BOOTSEL contention-limiting resistor,False
+SW2,BOOTSEL,Button_Switch_THT:SW_PUSH_6mm_H4.3mm,,,False
+J2,GPIO0-11,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical,,Pins1..12 ascending GPIO; pin13 +3V3 output; pin14 GND,False
+J3,GPIO12-23,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical,,Pins1..12 ascending GPIO; pin13 +3V3 output; pin14 GND,False
+J4,GPIO24-35,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical,,Pins1..12 ascending GPIO; pin13 +3V3 output; pin14 GND,False
+J5,GPIO36-47,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical,,Pins1..12 ascending GPIO; pin13 +3V3 output; pin14 GND,False
+J6,SWD / 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,,,False
+R7,2.2k,Resistor_SMD:R_0603_1608Metric,,LED current limiting,False
+D1,GREEN,LED_SMD:LED_0603_1608Metric,,,False

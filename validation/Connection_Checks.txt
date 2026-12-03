@@ -1,0 +1,3 @@
+PASS: 284 connection/value/footprint checks; all 48 GPIO headers; all 81 MCU pads accounted for.
+Uses the exported netlist; re-export and rerun after edits.
+Does not establish PCB layout quality or hardware operation.

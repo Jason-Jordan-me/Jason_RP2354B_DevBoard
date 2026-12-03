@@ -1,0 +1,10 @@
+# KiCad local settings, locks and automatic backups
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+_autosave-*
+*.bak
+.DS_Store
+Thumbs.db
+__pycache__/
